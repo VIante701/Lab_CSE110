@@ -1,0 +1,319 @@
+10. Find out which of the following are legal identifiers in Java, and which are not. Also, explain why the invalid ones are invalid. You can try to define each of these (items a to k below) as a variable in the Dr java interaction pane and find out.
+The first one is done for you as an Example. If you want to define hungry, you have to try int hungry;
+
+a) hungry	 b) 2AB	c) 312.2	d) MOBILE	 e) “Ans” 	f) $30
+g) Yes/No	 h) student-id	     i) A+3	 j) ‘X’		k) return
+
+a) hungry; It is valid .
+b) 2AB ;It is invalid because it is not possible to start variable name with numbers.
+c) 312.2 ; It is invalid because it is not possible to start variable name with numbers.
+d) MOBILE ; It is valid .
+e)"Ans" ; It is invalid because it is not possible to start variable name with special character except $ and _ .
+f) $30 ; It is valid .
+g) Yes/No ; It is invalid because Operators can not be present in the variable name.
+h) student-id ; It is invalid because it is not possible to start variable name with special character except $ and _ .
+i) A+3 ; It is invalid because Operators can not be in the variable name.
+j) 'X' ; It is invalid because it is not possible to start variable name with special character except $ and _ .
+k) return ;It is invalid because it is a Java keyword.
+
+11. Write the Java code for the following:
+  2.1 Declare an integer variable. Initialize it with some value of your choice and print it to check the value has been stored properly.
+  2.2 Declare and initialize another integer variable. Add this to the first one and print out the result. Verify that the addition has been done correctly.
+  2.3 Now print the product and division of the two integer numbers.
+  2.4 Repeat exercises 2.1, 2.2, and 2.3 for variables of data type double. Verify your answers.
+  2.5 Repeat exercises 2.1, 2.2, and 2.3 for one double data type and one integerdatatype. Verify your answers.
+  2.6 Repeat exercises 2.1 and 2.2 for variables of data type String. How doe the addition operator work for Strings? What if the first variable is an integer and the second is a String
+    and vice versa?
+
+//2.1
+public class JavaCode{
+  public static void main(String[]args){
+   int num_1 ;
+    num_1 = 7;
+     System.out.println("num_1 = " + num_1);
+  }
+}
+
+//2.2
+public class JavaCode{
+  public static void main(String[]args){
+   int num_1 ;
+    num_1 = 7;
+   int num_2;
+    num_2 = 9;
+   int sum=0;
+   sum= num_1+num_2;
+     System.out.println("sum = " + sum);
+  }
+}
+
+//2.3
+public class JavaCode{
+  public static void main(String[]args){
+   int num_1 ;
+    num_1 = 7;
+   int num_2;
+    num_2 = 9;
+   int product=0;
+   product= num_1*num_2;
+     System.out.println("product = " + product);
+  }
+}
+
+//2.4
+public class JavaCode{
+  public static void main(String[]args){
+   double num_1 ;
+    num_1 = 88.59;
+   double num_2;
+    num_2 = 57.53;
+   double sum= num_1+num_2;
+   double product= num_1*num_2;
+     System.out.println("num_1 = " + num_1);
+     System.out.println("sum = " + sum);
+     System.out.println("product = " + product);
+  }
+}
+
+//2.5
+public class JavaCode{
+  public static void main(String[]args){
+   double num_1 ;
+    num_1 = 56.235;
+   int num_2;
+    num_2 = 45;
+   double sum= num_1+num_2;
+   double product= num_1*num_2;
+     System.out.println("num_1 = " + num_1);
+     System.out.println("sum = " + sum);
+     System.out.println("product = " + product);
+  }
+}
+
+//2.6
+public class JavaCode{
+  public static void main(String[]args){
+   String num_1 ;
+    num_1 = "564";
+   String num_2;
+    num_2 = "897";
+   String sum= num_1+num_2;
+     System.out.println("num_1 = " + num_1);
+     System.out.println("sum = " + sum);
+  }
+}
+
+//2.6
+public class JavaCode{
+  public static void main(String[]args){
+   String num_1 ;
+    num_1 = "564";
+   int num_2;
+    num_2 = 159;
+   String sum= num_1+num_2;
+     System.out.println("num_1 = " + num_1);
+     System.out.println("sum = " + sum);
+  }
+}
+
+//2.6
+public class JavaCode{
+  public static void main(String[]args){
+   int num_1 ;
+    num_1 = 564;
+   String num_2;
+    num_2 = "159";
+   String sum= num_1+num_2;
+     System.out.println("num_1 = " + num_1);
+     System.out.println("sum = " + sum);
+  }
+}
+
+12. Write Java code that calculates and prints the circumference and area of a circle with a radius of 4 units. [Hint: use Math.PI to get the value of π]
+
+//12
+public class CircleArea{
+  public static void main(String[]args){
+   int radius = 4;
+   double circumference = 2*Math.PI*radius;
+   double area = Math.PI*radius*radius;
+   System.out.println("Circumference = " +circumference);
+   System.out.println("Area = " +area);
+  }
+}
+
+13. Write a Java code where given an integer we need to print the last 2 digits of that number. [Hint: Use the logic you used in one of the tasks in flowchart]
+
+//13
+public class LastDigits{
+  public static void main(String[]args){
+   int num_1 = 15466421;
+     int Last_2_digits = num_1%100;
+     System.out.println("Last 2 Digits = " + Last_2_digits);
+  }
+}
+
+14. Write a Java program that given a number in inches (you have to declare and initialize it yourself) converts it to meters. Note: One inch is 0.0254 meters.
+Test Data:
+Given a value for inch: 1000
+Expected Output:
+1000 inch is 25.4 meters
+
+//14
+public class Conversion{
+  public static void main(String[]args){
+   int inch_value = 1000;
+   double meter_value = inch_value*.0254;
+   System.out.println(inch_value+ " inch is " +meter_value+ " meters" );
+  }
+}
+
+15. Write a Java program declaring two integer variables and initializing them. Your task is to swap the values of these two variables. You must complete it using two different
+    approaches.
+ a. By Creating a third variable.
+ b. Without creating any other variables.
+
+//15_a
+public class Swapping{
+  public static void main(String[]args){
+    int num_1 = 45;
+    int num_2 = 54;
+    int num_3 = num_1 + num_2;
+    num_1 = num_3-num_1;
+    num_2 = num_3-num_1;
+    System.out.println("num_1 = " + num_1);
+    System.out.println("num_2 = " + num_2);
+  }
+}
+
+//15_b
+public class Swapping{
+  public static void main(String[]args){
+    int num_1 = 45;
+    int num_2 = 54;
+    num_1 = num_1+num_2;
+    num_2 = num_1-num_2;
+    num_1 = num_1-num_2;
+    System.out.println("num_1 = " + num_1);
+    System.out.println("num_2 = " + num_2);
+  }
+}
+
+16. Write a Java program to convert minutes into years and days. For simplicity, assume each year consists of 365 days.
+Test Data:
+Given the number of minutes: 3456789
+Expected Output:
+3456789 minutes is approximately 6 years and 210 days
+
+
+//16
+public class Conversion2{
+  public static void main(String[]args){
+   int minutes = 3456789;
+   int hours = 0;
+   int days = 0;
+   int r_days = 0;
+   int years = 0;
+   hours = minutes/60;
+   days = hours/24;
+   years = days/365;
+   r_days = days%365;
+   int total_days = days+r_days;
+   System.out.println(minutes+ " minutes is approximately " +years+ " years and " +total_days+ " days");
+  }
+}
+
+17. Suppose, you have three integer variables: a, b, c. Your first task is to assign the values 2, 5, 8 in these three variables. Next, you need to calculate and display the value of
+ variable d using the following formula:
+  d = (2b X {(c-a)/3})+7
+Write a Java program based on this mentioned scenario that prints the value of d after calculation. [Answer: 27]
+
+//17
+public class Formula{
+  public static void main(String[]args){
+   int a = 2;
+   int b = 5;
+   int c = 8;
+   double d = 0;
+   d = ((2*b)*((c-a)/3))+7;
+   System.out.println("The value of d = " +d);
+  }
+}
+
+18. Write a Java program that displays the 2 rightmost digits of your student ID in reverse order. For example, if your student id is 23221454, you need to print 4, and then 5. [Hint:
+Use the logic you used in one of the tasks in flowchart]
+
+//18
+public class ID{
+  public static void main(String[]args){
+   int student_id= 23221454;
+   int a = student_id%10;
+   int b = student_id/10;
+   int c = b%10;
+   System.out.println("Last 2 digits in reverse order = " +a+c);
+  }
+}
+
+19. Assume a Hexagon where each of the sides are of the same length. From the visualization, we can see the values of a and b are given. Your task is to write a Java code to find the
+ area and the circumference of the Hexagon.
+    ____________
+   /            |\
+  /             | \
+ /              |  \
+/           a=8 |___\
+\               |b=3/
+ \              |  /
+  \             | /
+   \____________|/
+
+//19
+public class Hexagon{
+  public static void main(String[]args){
+   int a = 8;
+   int b = 3;
+   double c = Math.sqrt((a*a)+(b*b));
+    double area = ((a*c)+(2*((1/2)*a*b)));
+    double circumference = 6*c;
+    System.out.println("Area = " +area);
+    System.out.println("Circumference = " +circumference);
+  }
+}
+
+20. Design a Java program to calculate Sin and Cos values from a right-angled triangle.
+
+                /|B
+               / |
+              /  |
+             /   |
+            /    |
+           /     |
+          /      |     
+        c/       |a  Assume the values of a and b are 4.5 and 9.5 respectively.
+        /        |   Finally, print the Sin and Cos values of angle A and angle B
+       /         |   (SinA, CosA, SinB, CosB). The formulas to calculate these
+      /          |   values are given below.
+     /           |
+    /            |   Hint: You need the values for all 3 sides to calculate both
+   /           __|   sin and cos. You are given only a and b. How would you get
+A /___________|__|C  the value of c? You’ll need the help of Math.sqrt().
+       b
+
+Trigonometry formulas:
+sin(A) = a/c  |	cos(A) = b/c  |	sin(B) = b/c	|  cos(B) = a/c
+
+//20
+public class Trigonometry{
+  public static void main(String[]args){
+   double a = 4.5;
+   double b = 9.5;
+   double c = Math.sqrt((a*a)+(b*b));
+   double sinA = a/c;
+   double sinB = b/c;
+   double cosA = b/c;
+   double cosB = a/c;
+   System.out.println("Sin(A) = " +sinA);
+   System.out.println("Sin(B) = " +sinB);
+   System.out.println("Cos(A) = " +cosA);
+   System.out.println("Cos(B) = " +cosB);
+  }
+}
